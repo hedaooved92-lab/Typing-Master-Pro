@@ -1,0 +1,40 @@
+{
+  "name": "typing_master_pro_streak_animation_update",
+  "version": "1.0.0",
+  "description": "A complete, offline-first desktop-style typing tutor application supporting **English (India)**, **Hindi (हिन्दी)**, and **Marathi (मराठी)** with real-time WPM/CPM/Accuracy telemetry, structured finger-placement lessons, timed examinations, passage library, multi-profile management, and Light/Dark themes.",
+  "main": "electron-main.cjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron .",
+    "build": "electron-builder --win nsis"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hedaooved92-lab/Typing-Master-Pro.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hedaooved92-lab/Typing-Master-Pro/issues"
+  },
+  "homepage": "https://github.com/hedaooved92-lab/Typing-Master-Pro#readme",
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.hedaooved.typingmasterpro",
+    "productName": "Typing Master Pro",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": "false",
+      "allowToChangeInstallationDirectory": "true"
+    }
+  }
+}
